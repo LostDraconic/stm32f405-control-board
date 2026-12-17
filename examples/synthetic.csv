@@ -1,0 +1,3 @@
+rail,nominal_v,tolerance_v,measured_v
+TP1_5V,5.00,0.25,5.02
+TP2_3V3,3.30,0.10,3.17
