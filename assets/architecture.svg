@@ -28,8 +28,9 @@
 <g font-size="18"><text x="912" y="108">Debug / reset</text><text x="912" y="189">PA4–PA7</text><text x="912" y="270">PB6 / PB7</text></g>
 <path stroke="#5fe0bd" stroke-width="2" stroke-dasharray="4 5" d="M202 158V250M430 158V250"/>
 <g stroke="#5fe0bd" stroke-width="3" fill="#0c1a2c"><circle cx="202" cy="250" r="6"/><circle cx="430" cy="250" r="6"/></g>
-<g fill="#5fe0bd" font-size="18" text-anchor="middle"><text x="202" y="281">TP1 · 5 V</text><text x="430" y="281">TP2 · 3.3 V</text></g>
+<g fill="#5fe0bd" font-size="18" text-anchor="middle"><text x="202" y="281">TP1</text><text x="430" y="281">TP2</text></g>
 <path stroke="#39516b" d="M40 312H1062"/>
-<text x="40" y="345" font-size="18" fill="#b8cce0">Layer stack</text>
-<g font-size="18"><text x="202" y="345">L1   Top signal</text><text x="430" y="345">L2   Ground</text><text x="633" y="345">L3   3.3 V</text><text x="818" y="345">L4   Bottom signal</text></g>
+<g font-size="18" fill="#b8cce0">
+<text x="40" y="345">Test points</text><text x="202" y="345">TP1 · 5 V input</text><text x="430" y="345">TP2 · 3.3 V output</text><text x="660" y="345">TP3 · Ground</text><text x="870" y="345">TP4 · Reset (NRST)</text>
+</g>
 </g></svg>
