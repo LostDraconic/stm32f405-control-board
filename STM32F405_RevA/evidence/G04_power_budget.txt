@@ -1,0 +1,29 @@
+Gate 04 first-pass power budget (datasheet values + labelled assumptions)
+
+  U1 STM32F405 Run 168 MHz, all peripherals, max @85 C        102.00 mA
+  D1 PWR LED via R3 1k: (3.3-VFmin)/1k                          1.50 mA
+  D2 STAT LED via R4 1k when on                                 1.50 mA
+  R6/R7 4.7k I2C pull-ups, both lines held low                  1.40 mA
+  R9 10k CS pull-up, CS driven low                              0.33 mA
+  NRST internal pull-up (30k min) with SW1 pressed              0.11 mA
+  Total on-board 3V3 load (worst case)                        106.84 mA
+  Typical (U1 87 mA typ, LEDs/pull-ups as above)               91.84 mA
+
+LDO (AP2112K-3.3) thermal, PD = (VIN-3.3)*I + VIN*IQ, theta-JA 184 C/W:
+  VIN 5.00 V, I 107 mA: PD 0.182 W, rise 33.5 C -> TJ 73.5 C at TA 40 C, 118.5 C at TA 85 C
+  VIN 5.50 V, I 107 mA: PD 0.235 W, rise 43.3 C -> TJ 83.3 C at TA 40 C, 128.3 C at TA 85 C
+
+Permissible accessory load (J3+J4 3V3 pins combined), TJ <= 125 C at TA 40 C -> PD <= 0.462 W:
+  VIN 5.00 V: total 272 mA -> accessory budget 165 mA
+  VIN 5.50 V: total 210 mA -> accessory budget 103 mA
+  => publish 100 mA combined for J3+J4 (VIN 5.5 V case, rounded down).
+
+Headroom: VIN_MIN 4.75 V - 3.3 V = 1.45 V vs dropout max 400 mV at 600 mA -> OK; at the 100 mA accessory limit ~207 mA total.
+USB input: 207 mA worst case incl. 100 mA accessories vs 500 mA USB 2.0 default -> OK (no Type-C current advertisement is read).
+MCU: VDD current 102 mA < IVDD abs max 240 mA (GPIO source current into accessories adds to this); PD ~0.37 W -> rise 17 C (theta-JA 46 C/W).
+Startup: U1 regulator inrush 160 typ / 200 max mA (DS8626 Table 19) is drawn while VDD rises; AP2112 has foldback (short-circuit 50 mA at VOUT=0),
+  so a heavy resistive accessory on 3V3 at plug-in can slow or stall start-up: verify the 3V3 rise on the bench with the intended accessories.
+Capacitance: VBUS_5V 4.7 uF (C1) <= 10 uF USB 2.0 device limit; VDD_3V3 13.8 uF (C2, C3, C7-C11, C14, C15) charged by the LDO.
+
+NOT covered (needs measurement or a decision): HSE/PLL analog adder, actual board copper (4-layer GND plane likely beats the 184 C/W test board),
+  cable drop at the source minimum, peak accessory current, ESD/TVS, fuse, OVP and reverse feed (none fitted in Rev A baseline).

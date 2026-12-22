@@ -1,0 +1,22 @@
+start 12/21/2026 9:07:40 PM
+closed existing SchLib editor
+default Component_1
+symbol STM32F405RGT6
+symbol AP2112K-3.3TRG1
+symbol USB4125-GF-A-0190
+symbol HDR_SWD_1x05
+symbol HDR_SPI_1x06
+symbol HDR_I2C_1x04
+symbol ABM3B-8.000MHZ-10-1-U-T
+symbol B3U-1000P
+symbol LTST-C190KGKT
+symbol R_0603
+symbol C_0603
+symbol C_0805
+symbol C_1206
+symbol TestPoint
+removed default Component_1
+save=True
+done
+closed for reopen
+reopen dump done

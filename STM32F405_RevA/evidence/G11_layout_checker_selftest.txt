@@ -1,0 +1,5 @@
+CLEARANCE -0.100  C3.2  <->  route93.0 SWDIO
+CLEARANCE -0.350  route56.0 GND  <->  route93.0 SWDIO
+OPEN  BOOT0: U1.60 | R5.1
+ANGLE SWDIO T (47.60,40.00)->(44.00,38.00)
+placed=39 routes=94 segments=165 vias=49 errors=3 angle_notes=1

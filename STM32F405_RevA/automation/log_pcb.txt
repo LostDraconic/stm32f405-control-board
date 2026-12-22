@@ -1,0 +1,334 @@
+=== PcbInfo 12/21/2026 9:37:22 PM
+origin abs (mm) 0.000, 0.000
+outline points=4 bbox 25.400,25.400 .. 177.800,127.000
+comp Y1 fp=XTAL_Abracon_ABM3B_5.0x3.2mm at 282.702,29.464 rot=90.000 layer=Top Layer
+comp U2 fp=SOT25_Diodes at 386.461,27.432 rot=0.000 layer=Top Layer
+comp U1 fp=LQFP64_10x10mm_P0.5mm at 333.375,32.258 rot=0.000 layer=Top Layer
+comp TP4 fp=TestPoint_Pad_D1.5mm at 191.643,26.797 rot=0.000 layer=Top Layer
+comp TP3 fp=TestPoint_Pad_D1.5mm at 197.485,26.797 rot=0.000 layer=Top Layer
+comp TP2 fp=TestPoint_Pad_D1.5mm at 185.801,26.797 rot=0.000 layer=Top Layer
+comp TP1 fp=TestPoint_Pad_D1.5mm at 180.467,26.797 rot=0.000 layer=Top Layer
+comp SW1 fp=SW_Omron_B3U-1000P at 322.453,27.178 rot=0.000 layer=Top Layer
+comp R10 fp=R_0603_1608Metric at 270.764,27.051 rot=90.000 layer=Top Layer
+comp R9 fp=R_0603_1608Metric at 292.862,26.289 rot=0.000 layer=Top Layer
+comp R8 fp=R_0603_1608Metric at 306.070,26.289 rot=0.000 layer=Top Layer
+comp R7 fp=R_0603_1608Metric at 267.081,26.289 rot=0.000 layer=Top Layer
+comp R6 fp=R_0603_1608Metric at 262.636,26.289 rot=0.000 layer=Top Layer
+comp R5 fp=R_0603_1608Metric at 301.625,26.289 rot=0.000 layer=Top Layer
+comp R4 fp=R_0603_1608Metric at 208.153,26.289 rot=0.000 layer=Top Layer
+comp R3 fp=R_0603_1608Metric at 372.364,26.289 rot=0.000 layer=Top Layer
+comp R2 fp=R_0603_1608Metric at 352.425,26.289 rot=0.000 layer=Top Layer
+comp R1 fp=R_0603_1608Metric at 356.870,26.289 rot=0.000 layer=Top Layer
+comp J4 fp=PinHeader_1x04_P2.54mm_Vertical at 277.495,34.671 rot=0.000 layer=Top Layer
+comp J3 fp=PinHeader_1x06_P2.54mm_Vertical at 288.290,39.751 rot=0.000 layer=Top Layer
+comp J2 fp=PinHeader_1x05_P2.54mm_Vertical at 343.408,37.211 rot=0.000 layer=Top Layer
+comp J1 fp=GCT_USB4125-GF-A-0190 at 383.032,31.496 rot=90.000 layer=Top Layer
+comp D2 fp=LED_0603_LiteOn_LTST-C190 at 203.708,26.416 rot=0.000 layer=Top Layer
+comp D1 fp=LED_0603_LiteOn_LTST-C190 at 348.107,26.416 rot=0.000 layer=Top Layer
+comp C15 fp=C_0805_2012Metric at 248.539,26.543 rot=0.000 layer=Top Layer
+comp C14 fp=C_0603_1608Metric at 241.808,27.051 rot=90.000 layer=Top Layer
+comp C13 fp=C_0805_2012Metric at 316.357,26.543 rot=0.000 layer=Top Layer
+comp C12 fp=C_0805_2012Metric at 310.769,26.543 rot=0.000 layer=Top Layer
+comp C11 fp=C_0603_1608Metric at 212.471,26.289 rot=0.000 layer=Top Layer
+comp C10 fp=C_0603_1608Metric at 230.124,27.051 rot=90.000 layer=Top Layer
+comp C9 fp=C_0603_1608Metric at 226.441,26.289 rot=0.000 layer=Top Layer
+comp C8 fp=C_0603_1608Metric at 221.996,26.289 rot=0.000 layer=Top Layer
+comp C7 fp=C_0603_1608Metric at 217.551,26.289 rot=0.000 layer=Top Layer
+comp C6 fp=C_0603_1608Metric at 258.191,26.289 rot=0.000 layer=Top Layer
+comp C5 fp=C_0603_1608Metric at 253.873,26.289 rot=0.000 layer=Top Layer
+comp C4 fp=C_0603_1608Metric at 297.180,26.289 rot=0.000 layer=Top Layer
+comp C3 fp=C_1206_3216Metric at 237.363,26.670 rot=0.000 layer=Top Layer
+comp C2 fp=C_0805_2012Metric at 367.665,26.543 rot=0.000 layer=Top Layer
+comp C1 fp=C_1206_3216Metric at 362.077,26.670 rot=0.000 layer=Top Layer
+components=39
+rule 41 "Schematic Supply Nets_2" scope1=InNet('GND') scope2=All : Voltage = 0.000
+rule 41 "Schematic Supply Nets_1" scope1=InNet('VDD_3V3') scope2=All : Voltage = 0.000
+rule 41 "Schematic Supply Nets" scope1=InNet('VBUS_5V') scope2=All : Voltage = 0.000
+rule 62 "UnpouredPolygon" scope1=All scope2=All : Allow modified - No  Allow shelved - No
+rule 56 "NetAntennae" scope1=All scope2=All : Net Antennae Tolerance = 0mil
+rule 59 "SilkToBoardRegionClearance" scope1=All scope2=All : Silk to Board Region Clearance
+rule 55 "SilkToSilkClearance" scope1=All scope2=All : Silk to Silk Clearance = 10mil
+rule 54 "SilkToSolderMaskClearance" scope1=IsPad scope2=All : Silk To Solder Mask Clearance = 10mil
+rule 53 "MinimumSolderMaskSliver" scope1=All scope2=All : Minimum Solder Mask Sliver = 10mil
+rule 52 "HoleToHoleClearance" scope1=All scope2=All : Hole To Hole Clearance = 10mil
+rule 51 "DiffPairsRouting" scope1=All scope2=All : Pref Gap = 10mil    Min Gap  = 10mil    Max Gap  = 10milPref Width = 15mil    Min Width  = 15mil    Max Width  = 15mil
+rule 49 "Fanout_BGA" scope1=IsBGA scope2=All : Style - Auto    Direction - Alternating In and Out Via Grid = 1mil
+rule 49 "Fanout_LCC" scope1=IsLCC scope2=All : Style - Auto    Direction - Alternating In and Out Via Grid = 1mil
+rule 49 "Fanout_SOIC" scope1=IsSOIC scope2=All : Style - Auto    Direction - Alternating In and Out Via Grid = 1mil
+rule 49 "Fanout_Small" scope1=(CompPinCount < 5) scope2=All : Style - Auto    Direction - Out Then In Via Grid = 1mil
+rule 49 "Fanout_Default" scope1=All scope2=All : Style - Auto    Direction - Alternating In and Out Via Grid = 1mil
+rule 42 "HoleSize" scope1=All scope2=All : Min = 1mil    Max = 100mil
+rule 48 "LayerPairs" scope1=All scope2=All : Layer Pairs - Enforce
+rule 50 "Height" scope1=All scope2=All : Pref Height = 500mil    Min Height = 0mil    Max Height = 1000mil
+rule 24 "ComponentClearance" scope1=All scope2=All : Horizontal Clearance = 10mil    Vertical Clearance = 10mil
+rule 57 "AssemblyTestpoint" scope1=All scope2=All : Under Comp - Allow    Sides - Top, Bottom    Pref Size = 60mil    Pref Hole Size = 32mil    Using Grid = Yes    Grid = 1mil    Grid Tolerance = 0.01mil
+rule 58 "AssemblyTestPointUsage" scope1=All scope2=All : Testpoint - One Required    Multiple - Not Allowed
+rule 43 "FabricationTestpoint" scope1=All scope2=All : Under Comp - Allow    Sides - Top, Bottom    Pref Size = 60mil    Pref Hole Size = 32mil    Using Grid = Yes    Grid = 1mil    Grid Tolerance = 0.01mil
+rule 44 "FabricationTestPointUsage" scope1=All scope2=All : Testpoint - One Required    Multiple - Not Allowed
+rule 7 "RoutingTopology" scope1=All scope2=All : Topology - Shortest
+rule 13 "SolderMaskExpansion" scope1=All scope2=All : Expansion = 0mil
+rule 14 "PasteMaskExpansion" scope1=All scope2=All : Expansion = 0mil
+rule 11 "RoutingVias" scope1=All scope2=All : Pref Size = 50mil    Pref Hole Size = 28mil
+rule 10 "RoutingCorners" scope1=All scope2=All : Style - 45 Degree    Min Setback = 100mil    Max Setback = 100mil
+rule 9 "RoutingLayers" scope1=All scope2=All : TopLayer - Enabled BottomLayer - Enabled 
+rule 8 "RoutingPriority" scope1=All scope2=All : Priority = 0
+rule 2 "Width" scope1=All scope2=All : Pref Width = 10mil    Min Width = 10mil    Max Width = 10mil
+rule 20 "PolygonConnect" scope1=All scope2=All : Style - Relief Connect    Width = 10mil    Angle = 90    # Entries = 4    Air Gap = 10mil    
+rule 12 "PlaneClearance" scope1=All scope2=All : Clearance = 20mil
+rule 6 "PlaneConnect" scope1=All scope2=All : Style - Relief Connect    Expansion = 20mil    Width = 10mil    Gap = 10mil    # Entries = 4
+rule 0 "Clearance" scope1=All scope2=All : Clearance = 10mil
+rule 16 "UnRoutedNet" scope1=All scope2=All : (No Attributes)
+rule 15 "ShortCircuit" scope1=All scope2=All : Short Circuit - Not Allowed
+rules=38
+nets=24
+=== PadNets 12/21/2026 9:38:02 PM
+pad rows=118
+=== Outline 12/21/2026 9:46:45 PM
+outline points=8 bbox 0.000,0.000 .. 78.000,52.000
+holes placed
+save=True
+=== Stack 12/21/2026 9:47:08 PM
+  layer Top Layer id=1 cu=0.036
+  layer Bottom Layer id=32 cu=0.036
+  signal layers=2 in stack=2
+  inserted plane 1
+  inserted plane 2
+  planes named
+  layer Top Layer id=1 cu=0.036
+  layer L2_GND id=39 cu=0.036 net=GND pullback=0.500
+  layer L3_VDD_3V3 id=40 cu=0.036 net=VDD_3V3 pullback=0.500
+  layer Bottom Layer id=32 cu=0.036
+  signal layers=2 in stack=4
+save=True
+=== Rules 12/21/2026 9:48:10 PM
+Clearance: Clearance = 7.874mil
+Width (signal): not (InNet('VBUS_5V') or InNet('VDD_3V3') or InNet('GND')) Pref Width = 7.874mil    Min Width = 7.874mil    Max Width = 31.496mil
+Width_Power: (InNet('VBUS_5V') or InNet('VDD_3V3') or InNet('GND')) Pref Width = 19.685mil    Min Width = 11.811mil    Max Width = 31.496mil
+RoutingVias: Pref Size = 23.622mil    Pref Hole Size = 11.811mil
+HoleSize: Min = 9.842mil    Max = 129.921mil
+SolderMaskExpansion: Expansion = 1.968mil
+=== Rules 12/21/2026 9:48:36 PM
+Clearance: Clearance = 7.874mil
+Width (signal): not (InNet('VBUS_5V') or InNet('VDD_3V3') or InNet('GND')) Pref Width = 7.874mil    Min Width = 7.874mil    Max Width = 31.496mil
+Width_Power: (InNet('VBUS_5V') or InNet('VDD_3V3') or InNet('GND')) Pref Width = 19.685mil    Min Width = 11.811mil    Max Width = 31.496mil
+RoutingVias: Pref Size = 23.622mil    Pref Hole Size = 11.811mil
+HoleSize: Min = 9.842mil    Max = 129.921mil
+SolderMaskExpansion: Expansion = 1.968mil
+=== Rules 12/21/2026 9:51:02 PM
+Clearance: Clearance = 7.874mil
+Width (signal): not (InNet('VBUS_5V') or InNet('VDD_3V3') or InNet('GND')) Pref Width = 7.874mil    Min Width = 7.874mil    Max Width = 31.496mil
+Width_Power: (InNet('VBUS_5V') or InNet('VDD_3V3') or InNet('GND')) Pref Width = 19.685mil    Min Width = 11.811mil    Max Width = 31.496mil
+RoutingVias: Pref Size = 23.622mil    Pref Hole Size = 11.811mil
+HoleSize: Min = 9.842mil    Max = 129.921mil
+SolderMaskExpansion: Expansion = 1.968mil
+sliver rule kind=53 Minimum Solder Mask Sliver = 10mil
+MinimumSolderMaskSliver: Minimum Solder Mask Sliver = 3.937mil
+PasteMaskExpansion: not HasFootprint('TestPoint_Pad_D1.5mm') Expansion = 0mil
+PasteMask_TestPoints: HasFootprint('TestPoint_Pad_D1.5mm') Expansion = -31.496mil
+save=False
+=== SaveOnly 12/21/2026 9:51:35 PM
+save=False
+=== SaveViaProcess 12/21/2026 9:52:01 PM
+modified=True kind=PCB file=C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\STM32F405_RevA.PcbDoc
+after save modified=True
+=== EndOpenCommand 12/21/2026 9:52:27 PM
+postprocess done
+save=False
+=== EndOpenCommand 12/21/2026 9:53:02 PM
+postprocess done
+save=True
+=== PlaceAll 12/21/2026 10:06:50 PM
+placed 39
+save=True
+=== PcbInfo 12/21/2026 10:07:12 PM
+origin abs (mm) 25.400, 25.400
+outline points=8 bbox 0.000,0.000 .. 78.000,52.000
+comp Y1 fp=XTAL_Abracon_ABM3B_5.0x3.2mm at 24.500,28.500 rot=180.000 layer=Top Layer
+comp U2 fp=SOT25_Diodes at 14.500,44.000 rot=0.000 layer=Top Layer
+comp U1 fp=LQFP64_10x10mm_P0.5mm at 37.000,26.000 rot=0.000 layer=Top Layer
+comp TP4 fp=TestPoint_Pad_D1.5mm at 47.000,4.500 rot=0.000 layer=Top Layer
+comp TP3 fp=TestPoint_Pad_D1.5mm at 41.000,4.500 rot=0.000 layer=Top Layer
+comp TP2 fp=TestPoint_Pad_D1.5mm at 35.000,4.500 rot=0.000 layer=Top Layer
+comp TP1 fp=TestPoint_Pad_D1.5mm at 29.000,4.500 rot=0.000 layer=Top Layer
+comp SW1 fp=SW_Omron_B3U-1000P at 12.500,10.000 rot=0.000 layer=Top Layer
+comp R10 fp=R_0603_1608Metric at 28.200,25.600 rot=270.000 layer=Top Layer
+comp R9 fp=R_0603_1608Metric at 44.000,10.600 rot=90.000 layer=Top Layer
+comp R8 fp=R_0603_1608Metric at 38.750,17.300 rot=270.000 layer=Top Layer
+comp R7 fp=R_0603_1608Metric at 35.400,43.000 rot=0.000 layer=Top Layer
+comp R6 fp=R_0603_1608Metric at 39.500,43.000 rot=180.000 layer=Top Layer
+comp R5 fp=R_0603_1608Metric at 35.250,37.400 rot=90.000 layer=Top Layer
+comp R4 fp=R_0603_1608Metric at 23.000,11.000 rot=270.000 layer=Top Layer
+comp R3 fp=R_0603_1608Metric at 19.000,11.000 rot=270.000 layer=Top Layer
+comp R2 fp=R_0603_1608Metric at 11.200,34.100 rot=0.000 layer=Top Layer
+comp R1 fp=R_0603_1608Metric at 11.200,35.900 rot=0.000 layer=Top Layer
+comp J4 fp=PinHeader_1x04_P2.54mm_Vertical at 63.000,12.500 rot=0.000 layer=Top Layer
+comp J3 fp=PinHeader_1x06_P2.54mm_Vertical at 63.000,31.000 rot=0.000 layer=Top Layer
+comp J2 fp=PinHeader_1x05_P2.54mm_Vertical at 63.000,47.500 rot=0.000 layer=Top Layer
+comp J1 fp=GCT_USB4125-GF-A-0190 at 0.000,35.000 rot=270.000 layer=Top Layer
+comp D2 fp=LED_0603_LiteOn_LTST-C190 at 23.000,8.000 rot=90.000 layer=Top Layer
+comp D1 fp=LED_0603_LiteOn_LTST-C190 at 19.000,8.000 rot=90.000 layer=Top Layer
+comp C15 fp=C_0805_2012Metric at 26.800,22.600 rot=270.000 layer=Top Layer
+comp C14 fp=C_0603_1608Metric at 28.400,22.600 rot=270.000 layer=Top Layer
+comp C13 fp=C_0805_2012Metric at 46.000,31.900 rot=90.000 layer=Top Layer
+comp C12 fp=C_0805_2012Metric at 40.250,17.200 rot=270.000 layer=Top Layer
+comp C11 fp=C_0603_1608Metric at 30.250,32.400 rot=90.000 layer=Top Layer
+comp C10 fp=C_0603_1608Metric at 33.500,34.200 rot=0.000 layer=Top Layer
+comp C9 fp=C_0603_1608Metric at 44.400,31.600 rot=90.000 layer=Top Layer
+comp C8 fp=C_0603_1608Metric at 42.600,17.600 rot=270.000 layer=Top Layer
+comp C7 fp=C_0603_1608Metric at 32.775,16.600 rot=180.000 layer=Top Layer
+comp C6 fp=C_0603_1608Metric at 24.500,23.400 rot=0.000 layer=Top Layer
+comp C5 fp=C_0603_1608Metric at 26.500,32.000 rot=90.000 layer=Top Layer
+comp C4 fp=C_0603_1608Metric at 16.200,10.000 rot=270.000 layer=Top Layer
+comp C3 fp=C_1206_3216Metric at 44.500,38.000 rot=0.000 layer=Top Layer
+comp C2 fp=C_0805_2012Metric at 14.550,47.200 rot=0.000 layer=Top Layer
+comp C1 fp=C_1206_3216Metric at 10.500,42.900 rot=90.000 layer=Top Layer
+components=39
+rule 14 "PasteMask_TestPoints" scope1=HasFootprint('TestPoint_Pad_D1.5mm') scope2=All : Expansion = -31.496mil
+rule 2 "Width_Power" scope1=(InNet('VBUS_5V') or InNet('VDD_3V3') or InNet('GND')) scope2=All : Pref Width = 19.685mil    Min Width = 11.811mil    Max Width = 31.496mil
+rule 41 "Schematic Supply Nets_2" scope1=InNet('GND') scope2=All : Voltage = 0.000
+rule 41 "Schematic Supply Nets_1" scope1=InNet('VDD_3V3') scope2=All : Voltage = 0.000
+rule 41 "Schematic Supply Nets" scope1=InNet('VBUS_5V') scope2=All : Voltage = 0.000
+rule 62 "UnpouredPolygon" scope1=All scope2=All : Allow modified - No  Allow shelved - No
+rule 56 "NetAntennae" scope1=All scope2=All : Net Antennae Tolerance = 0mil
+rule 59 "SilkToBoardRegionClearance" scope1=All scope2=All : Silk to Board Region Clearance
+rule 55 "SilkToSilkClearance" scope1=All scope2=All : Silk to Silk Clearance = 10mil
+rule 54 "SilkToSolderMaskClearance" scope1=IsPad scope2=All : Silk To Solder Mask Clearance = 10mil
+rule 53 "MinimumSolderMaskSliver" scope1=All scope2=All : Minimum Solder Mask Sliver = 3.937mil
+rule 52 "HoleToHoleClearance" scope1=All scope2=All : Hole To Hole Clearance = 10mil
+rule 51 "DiffPairsRouting" scope1=All scope2=All : Pref Gap = 10mil    Min Gap  = 10mil    Max Gap  = 10milPref Width = 15mil    Min Width  = 15mil    Max Width  = 15mil
+rule 49 "Fanout_BGA" scope1=IsBGA scope2=All : Style - Auto    Direction - Alternating In and Out Via Grid = 1mil
+rule 49 "Fanout_LCC" scope1=IsLCC scope2=All : Style - Auto    Direction - Alternating In and Out Via Grid = 1mil
+rule 49 "Fanout_SOIC" scope1=IsSOIC scope2=All : Style - Auto    Direction - Alternating In and Out Via Grid = 1mil
+rule 49 "Fanout_Small" scope1=(CompPinCount < 5) scope2=All : Style - Auto    Direction - Out Then In Via Grid = 1mil
+rule 49 "Fanout_Default" scope1=All scope2=All : Style - Auto    Direction - Alternating In and Out Via Grid = 1mil
+rule 42 "HoleSize" scope1=All scope2=All : Min = 9.842mil    Max = 129.921mil
+rule 48 "LayerPairs" scope1=All scope2=All : Layer Pairs - Enforce
+rule 50 "Height" scope1=All scope2=All : Pref Height = 500mil    Min Height = 0mil    Max Height = 1000mil
+rule 24 "ComponentClearance" scope1=All scope2=All : Horizontal Clearance = 10mil    Vertical Clearance = 10mil
+rule 57 "AssemblyTestpoint" scope1=All scope2=All : Under Comp - Allow    Sides - Top, Bottom    Pref Size = 60mil    Pref Hole Size = 32mil    Using Grid = Yes    Grid = 1mil    Grid Tolerance = 0.01mil
+rule 58 "AssemblyTestPointUsage" scope1=All scope2=All : Testpoint - One Required    Multiple - Not Allowed
+rule 43 "FabricationTestpoint" scope1=All scope2=All : Under Comp - Allow    Sides - Top, Bottom    Pref Size = 60mil    Pref Hole Size = 32mil    Using Grid = Yes    Grid = 1mil    Grid Tolerance = 0.01mil
+rule 44 "FabricationTestPointUsage" scope1=All scope2=All : Testpoint - One Required    Multiple - Not Allowed
+rule 7 "RoutingTopology" scope1=All scope2=All : Topology - Shortest
+rule 13 "SolderMaskExpansion" scope1=All scope2=All : Expansion = 1.968mil
+rule 14 "PasteMaskExpansion" scope1=not HasFootprint('TestPoint_Pad_D1.5mm') scope2=All : Expansion = 0mil
+rule 11 "RoutingVias" scope1=All scope2=All : Pref Size = 23.622mil    Pref Hole Size = 11.811mil
+rule 10 "RoutingCorners" scope1=All scope2=All : Style - 45 Degree    Min Setback = 100mil    Max Setback = 100mil
+rule 9 "RoutingLayers" scope1=All scope2=All : TopLayer - Enabled InternalPlane1 - DisabledInternalPlane2 - DisabledBottomLayer - Enabled 
+rule 8 "RoutingPriority" scope1=All scope2=All : Priority = 0
+rule 2 "Width" scope1=not (InNet('VBUS_5V') or InNet('VDD_3V3') or InNet('GND')) scope2=All : Pref Width = 7.874mil    Min Width = 7.874mil    Max Width = 31.496mil
+rule 20 "PolygonConnect" scope1=All scope2=All : Style - Relief Connect    Width = 10mil    Angle = 90    # Entries = 4    Air Gap = 10mil    
+rule 12 "PlaneClearance" scope1=All scope2=All : Clearance = 20mil
+rule 6 "PlaneConnect" scope1=All scope2=All : Style - Relief Connect    Expansion = 20mil    Width = 10mil    Gap = 10mil    # Entries = 4
+rule 0 "Clearance" scope1=All scope2=All : Clearance = 7.874mil
+rule 16 "UnRoutedNet" scope1=All scope2=All : (No Attributes)
+rule 15 "ShortCircuit" scope1=All scope2=All : Short Circuit - Not Allowed
+rules=40
+nets=24
+=== RouteAll 12/21/2026 10:08:08 PM
+cleared copper objects 0
+tracks 165 vias 49
+save=True
+=== RunDrc 12/21/2026 10:08:49 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== NetDiag 12/21/2026 10:09:51 PM
+  first track net=nil, InNet=False
+tracks=177 with net=165 vias=49 with net=49
+=== RouteAll 12/21/2026 10:11:10 PM
+cleared copper objects 214
+tracks 165 vias 49
+save=True
+=== RunDrc 12/21/2026 10:11:35 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== PlaneFix 12/21/2026 10:12:51 PM
+before: IP1 net=GND IP2 net=VDD_3V3
+GND through-objects=35 connected to L2=35; VDD_3V3 through-objects=16 connected to L3=16
+after: IP1 net=GND IP2 net=VDD_3V3
+GND through-objects=35 connected to L2=35; VDD_3V3 through-objects=16 connected to L3=16
+save=True
+=== RunDrc 12/21/2026 10:13:17 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== MasterDump 12/21/2026 10:15:04 PM
+=== MasterDump 12/21/2026 10:15:37 PM
+=== RunDrc 12/21/2026 10:18:16 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== SilkPrep 12/21/2026 10:20:02 PM
+designators resized 39
+save=True
+=== DumpSilk 12/21/2026 10:20:17 PM
+silk rows 136
+=== PlaceAll 12/21/2026 10:22:20 PM
+placed 39
+save=True
+=== RouteAll 12/21/2026 10:22:35 PM
+cleared copper objects 214
+tracks 165 vias 49
+save=True
+=== DumpSilk 12/21/2026 10:23:01 PM
+silk rows 136
+=== PlaceAll 12/21/2026 10:32:26 PM
+placed 39
+save=True
+=== RouteAll 12/21/2026 10:32:41 PM
+cleared copper objects 214
+tracks 164 vias 49
+save=True
+=== SilkRules 12/21/2026 10:33:07 PM
+silk to mask = 0.150
+silk to silk = 0.150
+save=True
+=== SilkApply 12/21/2026 10:33:17 PM
+cleared free silk 0
+silk applied
+save=True
+=== RunDrc 12/21/2026 10:33:37 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== DesTest 12/21/2026 10:34:36 PM
+=== DesTest 12/21/2026 10:37:54 PM
+before name at 30.485,33.893 autopos=0
+after name at 36.140,25.600 autopos=0 manual=0
+=== SilkApply 12/21/2026 10:39:13 PM
+cleared free silk 32
+silk applied
+save=True
+=== RunDrc 12/21/2026 10:39:28 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== DumpSilk 12/21/2026 10:40:09 PM
+silk rows 168
+=== SilkApply 12/21/2026 10:41:27 PM
+cleared free silk 32
+silk applied
+save=True
+=== RunDrc 12/21/2026 10:41:42 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== RunDrc 12/21/2026 10:44:13 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== PadNets 12/21/2026 10:44:44 PM
+pad rows=118
+=== TentVias 12/21/2026 10:58:02 PM
+vias=49 tented_before=0 tented_after=0
+save=True
+=== ViaMaskRule 12/21/2026 10:58:49 PM
+SolderMaskExpansion: not IsVia Expansion = 1.968mil
+SolderMask_Vias_Tented: IsVia Expansion = -11.811mil
+save=True
+=== RunDrc 12/21/2026 10:59:04 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== RunDrc 12/21/2026 11:08:50 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== PadNets 12/21/2026 11:09:20 PM
+pad rows=118
+=== RunDrc 12/21/2026 11:10:39 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== PadNets 12/21/2026 11:11:09 PM
+pad rows=118
+=== RouteAll 12/21/2026 11:15:20 PM
+cleared copper objects 213
+tracks 164 vias 49
+save=True
+=== RunDrc 12/21/2026 11:16:46 PM
+drc done -> C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G12_DRC_report.html exists=False
+=== PadNets 12/21/2026 11:17:22 PM
+pad rows=118
+=== DumpCopper 12/21/2026 11:18:01 PM
+rows=213

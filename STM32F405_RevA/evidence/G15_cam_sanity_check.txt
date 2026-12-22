@@ -1,0 +1,20 @@
+CAM sanity check of Altium-generated draft Gerbers/drill (independent Python parse)
+GM1 (Mechanical 1 = board outline) extents: 78.000 x 52.000 mm
+  GKO  keep-out (empty expected)  flashes=  0 draws=   0 polarity=Positive
+  GTL  top copper                 flashes=211 draws= 149 polarity=Positive
+  GP1  L2_GND plane               flashes= 72 draws=   8 polarity=Negative
+  GP2  L3_VDD_3V3 plane           flashes= 72 draws=   8 polarity=Negative
+  GBL  bottom copper              flashes= 72 draws=  15 polarity=Positive
+  GTS  top mask openings          flashes=162 draws=   0 polarity=Negative
+  GBS  bottom mask openings       flashes= 23 draws=   0 polarity=Negative
+  GTP  top paste                  flashes=135 draws=   0 polarity=Positive
+  GBP  bottom paste               flashes=  0 draws=   0 polarity=Positive
+  GTO  top silk                   flashes=  0 draws=3186 polarity=Positive
+  GBO  bottom silk                flashes=  0 draws=5670 polarity=Positive
+  NPTH (4.2, 4.2) mask opening on top: True
+  NPTH (73.8, 4.2) mask opening on top: True
+  NPTH (4.2, 47.8) mask opening on top: True
+  NPTH (73.8, 47.8) mask opening on top: True
+round drill tools (mm, type): {1: (0.3, 'PLATED'), 3: (1.1, 'PLATED'), 4: (3.2, 'NON_PLATED')}  hits: {1: 49, 3: 15, 4: 4}
+NPTH hits relative to outline origin: [(4.2, 4.2), (73.8, 4.2), (73.8, 47.8), (4.2, 47.8)]
+slot file: routed slots (M15..M16) = 4  tools: [('02', '0.02362')]

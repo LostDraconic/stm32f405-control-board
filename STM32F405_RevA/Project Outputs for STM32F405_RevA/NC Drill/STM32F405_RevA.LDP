@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\STM32F405_RevA.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=stm32f405_reva-roundholes.txt|DrillLayers=gtl,gp1,gp2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=stm32f405_reva-slotholes.txt|DrillLayers=gtl,gp1,gp2,gbl

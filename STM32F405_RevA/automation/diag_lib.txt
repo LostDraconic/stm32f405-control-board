@@ -1,0 +1,17 @@
+lib C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\STM32F405_RevA.PcbLib
+SOT25_Diodes group-unfiltered=0
+C_0603_1608Metric group-unfiltered=0
+C_0805_2012Metric group-unfiltered=0
+C_1206_3216Metric group-unfiltered=0
+R_0603_1608Metric group-unfiltered=0
+SW_Omron_B3U-1000P group-unfiltered=0
+TestPoint_Pad_D1.5mm group-unfiltered=0
+GCT_USB4125-GF-A-0190 group-unfiltered=0
+LQFP64_10x10mm_P0.5mm group-unfiltered=0
+LED_0603_LiteOn_LTST-C190 group-unfiltered=0
+XTAL_Abracon_ABM3B_5.0x3.2mm group-unfiltered=0
+PinHeader_1x04_P2.54mm_Vertical group-unfiltered=0
+PinHeader_1x05_P2.54mm_Vertical group-unfiltered=0
+PinHeader_1x06_P2.54mm_Vertical group-unfiltered=0
+board objects (current fp) = 0
+current = LQFP64_10x10mm_P0.5mm

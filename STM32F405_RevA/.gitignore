@@ -1,0 +1,9 @@
+# Altium local files
+History/
+__Previews/
+Project Logs for */
+*.$$$
+*.SchDocPreview
+*.PcbDocPreview
+automation/scratch/
+automation/scratch_*.PcbLib

@@ -1,0 +1,52 @@
+Altium Designer Pick and Place Locations
+C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\Project Outputs for STM32F405_RevA\Pick Place\Pick Place for STM32F405_RevA.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       21/12/26
+Time:       23:21
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+Center-X(mil) Center-Y(mil) Comment           Description                                                                                                    Designator Footprint                       Layer    Rotation 
+964.567       1122.047      8MHz              "Abracon ABM3B 8.000 MHz crystal, CL 10 pF, +/-10 ppm, 5.0x3.2 mm. Pins 1 and 3 crystal, 2 and 4 case."        Y1         XTAL_Abracon_ABM3B_5.0x3.2mm    TopLayer 180      
+570.866       1732.284      AP2112K-3.3TRG1   "Diodes AP2112K-3.3, 600 mA CMOS LDO, 3.3 V fixed, SOT25. 1 VIN, 2 GND, 3 EN, 4 NC, 5 VOUT."                   U2         SOT25_Diodes                    TopLayer 0        
+1456.693      1023.622      STM32F405RGT6     "ST STM32F405RGT6, Arm Cortex-M4F MCU, 1 MB flash, LQFP64 10x10 mm. Pin numbers per DS8626 Rev 12 Figure 12."  U1         LQFP64_10x10mm_P0.5mm           TopLayer 0        
+1850.394      177.165       NRST              "Test point: top exposed copper pad, D1.5 mm, no paste."                                                       TP4        TestPoint_Pad_D1.5mm            TopLayer 0        
+1614.173      177.165       GND               "Test point: top exposed copper pad, D1.5 mm, no paste."                                                       TP3        TestPoint_Pad_D1.5mm            TopLayer 0        
+1377.953      177.165       3V3               "Test point: top exposed copper pad, D1.5 mm, no paste."                                                       TP2        TestPoint_Pad_D1.5mm            TopLayer 0        
+1141.732      177.165       5V                "Test point: top exposed copper pad, D1.5 mm, no paste."                                                       TP1        TestPoint_Pad_D1.5mm            TopLayer 0        
+492.126       393.701       RST               "Omron B3U-1000P tactile switch, normally open, top actuated, 2 terminals."                                    SW1        SW_Omron_B3U-1000P              TopLayer 0        
+1125.984      1007.874      0R                "Chip resistor, 0603 (1608 metric)."                                                                           R10        R_0603_1608Metric               TopLayer 270      
+1732.284      417.323       10k               "Chip resistor, 0603 (1608 metric)."                                                                           R9         R_0603_1608Metric               TopLayer 90       
+1525.591      681.102       10k               "Chip resistor, 0603 (1608 metric)."                                                                           R8         R_0603_1608Metric               TopLayer 270      
+1393.701      1692.913      4.7k              "Chip resistor, 0603 (1608 metric)."                                                                           R7         R_0603_1608Metric               TopLayer 0        
+1555.118      1692.913      4.7k              "Chip resistor, 0603 (1608 metric)."                                                                           R6         R_0603_1608Metric               TopLayer 180      
+1387.795      1472.441      10k               "Chip resistor, 0603 (1608 metric)."                                                                           R5         R_0603_1608Metric               TopLayer 90       
+905.512       433.071       1k                "Chip resistor, 0603 (1608 metric)."                                                                           R4         R_0603_1608Metric               TopLayer 270      
+748.032       433.071       1k                "Chip resistor, 0603 (1608 metric)."                                                                           R3         R_0603_1608Metric               TopLayer 270      
+440.945       1342.520      5.1k              "Chip resistor, 0603 (1608 metric)."                                                                           R2         R_0603_1608Metric               TopLayer 0        
+440.945       1413.386      5.1k              "Chip resistor, 0603 (1608 metric)."                                                                           R1         R_0603_1608Metric               TopLayer 0        
+2480.315      342.126       I2C1              "I2C1 header 1x4 2.54 mm: 1 SCL, 2 SDA, 3 3V3 out, 4 GND."                                                     J4         PinHeader_1x04_P2.54mm_Vertical TopLayer 0        
+2480.315      970.472       SPI1              "SPI1 header 1x6 2.54 mm: 1 CS_N, 2 SCK, 3 MISO, 4 MOSI, 5 3V3 out, 6 GND."                                    J3         PinHeader_1x06_P2.54mm_Vertical TopLayer 0        
+2480.315      1670.079      SWD               "SWD header 1x5 2.54 mm (custom pinout): 1 SWDIO, 2 SWCLK, 3 NRST, 4 VTREF 3V3 (reference sense only), 5 GND." J2         PinHeader_1x05_P2.54mm_Vertical TopLayer 0        
+178.740       1377.953      USB4125-GF-A-0190 "GCT USB4125 USB Type-C receptacle, power only (VBUS, CC1, CC2, GND), 4 shell stakes SH1-SH4 (local IDs)."     J1         GCT_USB4125-GF-A-0190           TopLayer 270      
+905.512       314.961       STAT              "Lite-On LTST-C190KGKT green LED 0603. Pin 1 = cathode (K), pin 2 = anode (A)."                                D2         LED_0603_LiteOn_LTST-C190       TopLayer 90       
+748.032       314.961       PWR               "Lite-On LTST-C190KGKT green LED 0603. Pin 1 = cathode (K), pin 2 = anode (A)."                                D1         LED_0603_LiteOn_LTST-C190       TopLayer 90       
+1047.244      889.764       1uF               "Ceramic capacitor, 0805 (2012 metric)."                                                                       C15        C_0805_2012Metric               TopLayer 270      
+1118.110      889.764       100nF             "Ceramic capacitor, 0603 (1608 metric)."                                                                       C14        C_0603_1608Metric               TopLayer 270      
+1820.866      1255.906      2.2uF             "Ceramic capacitor, 0805 (2012 metric)."                                                                       C13        C_0805_2012Metric               TopLayer 90       
+1600.394      677.165       2.2uF             "Ceramic capacitor, 0805 (2012 metric)."                                                                       C12        C_0805_2012Metric               TopLayer 270      
+1190.945      1275.591      100nF             "Ceramic capacitor, 0603 (1608 metric)."                                                                       C11        C_0603_1608Metric               TopLayer 90       
+1318.898      1346.457      100nF             "Ceramic capacitor, 0603 (1608 metric)."                                                                       C10        C_0603_1608Metric               TopLayer 0        
+1748.032      1244.094      100nF             "Ceramic capacitor, 0603 (1608 metric)."                                                                       C9         C_0603_1608Metric               TopLayer 90       
+1677.165      692.913       100nF             "Ceramic capacitor, 0603 (1608 metric)."                                                                       C8         C_0603_1608Metric               TopLayer 270      
+1290.354      653.543       100nF             "Ceramic capacitor, 0603 (1608 metric)."                                                                       C7         C_0603_1608Metric               TopLayer 180      
+942.913       921.260       10pF              "Ceramic capacitor, 0603 (1608 metric)."                                                                       C6         C_0603_1608Metric               TopLayer 0        
+1043.307      1267.716      10pF              "Ceramic capacitor, 0603 (1608 metric)."                                                                       C5         C_0603_1608Metric               TopLayer 90       
+637.795       393.701       100nF             "Ceramic capacitor, 0603 (1608 metric)."                                                                       C4         C_0603_1608Metric               TopLayer 270      
+1751.968      1496.063      10uF              "Ceramic capacitor, 1206 (3216 metric)."                                                                       C3         C_1206_3216Metric               TopLayer 0        
+572.835       1858.268      2.2uF             "Ceramic capacitor, 0805 (2012 metric)."                                                                       C2         C_0805_2012Metric               TopLayer 0        
+413.386       1688.976      4.7uF             "Ceramic capacitor, 1206 (3216 metric)."                                                                       C1         C_1206_3216Metric               TopLayer 90       

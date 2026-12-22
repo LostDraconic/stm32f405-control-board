@@ -1,0 +1,21 @@
+lib objid=33
+save lib True exists=True
+project created
+focused project Free Documents
+sch objid=32
+placed ZZPIN at 0,0
+moved to 2000,2000
+pin 1 loc=2000,2000 orient=0 len=200
+pin 2 loc=1700,1500 orient=2 len=200
+save sch True
+added to project
+project 0 Free Documents docs=2
+project 1 C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\STM32F405_RevA.PrjPcb docs=4
+project 2 C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\automation\RevA_Automation.PrjScr docs=8
+project 3 PCB_Project1.PrjPCB docs=0
+compile PCB_Project1.PrjPCB docs=1
+nets=4
+net P2_AT_LOCATION:
+net P2_AT_FAR_END: X1.2
+net P1_AT_LOCATION:
+net P1_AT_FAR_END: X1.1

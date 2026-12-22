@@ -1,0 +1,1 @@
+sizeX=15500 sizeY=11100 margin=200 style=1

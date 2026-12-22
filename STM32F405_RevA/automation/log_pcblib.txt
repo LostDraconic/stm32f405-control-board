@@ -1,0 +1,36 @@
+start 12/21/2026 8:54:04 PM target C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\STM32F405_RevA.PcbLib
+closed existing editor for target
+origin 500000000,500000000 file C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\STM32F405_RevA.PcbLib
+default PCBComponent_1
+footprint LQFP64_10x10mm_P0.5mm
+  primitives=81
+footprint SOT25_Diodes
+  primitives=16
+footprint GCT_USB4125-GF-A-0190
+  primitives=22
+footprint PinHeader_1x05_P2.54mm_Vertical
+  primitives=18
+footprint PinHeader_1x06_P2.54mm_Vertical
+  primitives=19
+footprint PinHeader_1x04_P2.54mm_Vertical
+  primitives=17
+footprint XTAL_Abracon_ABM3B_5.0x3.2mm
+  primitives=17
+footprint SW_Omron_B3U-1000P
+  primitives=13
+footprint LED_0603_LiteOn_LTST-C190
+  primitives=14
+footprint R_0603_1608Metric
+  primitives=12
+footprint C_0603_1608Metric
+  primitives=12
+footprint C_0805_2012Metric
+  primitives=12
+footprint C_1206_3216Metric
+  primitives=12
+footprint TestPoint_Pad_D1.5mm
+  primitives=6
+removing default PCBComponent_1
+save=True
+in-session LQFP64 primitives=81
+done

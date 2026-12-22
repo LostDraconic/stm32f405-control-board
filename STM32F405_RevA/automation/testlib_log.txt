@@ -1,0 +1,8 @@
+origin 500000000,500000000
+A group=1 board=1 GetPrimitiveCount=1
+B group=1 board=1 GetPrimitiveCount=1
+save True exists=True
+closed
+reopened METHOD_A group=1 board=1 GetPrimitiveCount=1
+reopened METHOD_B group=1 board=1 GetPrimitiveCount=1
+reopened PCBComponent_1 group=0 board=0 GetPrimitiveCount=0

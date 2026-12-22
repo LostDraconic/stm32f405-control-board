@@ -1,0 +1,154 @@
+SCHLIB C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\STM32F405_RevA.SchLib read 12/21/2026 9:08:05 PM
+SYMBOL ABM3B-8.000MHZ-10-1-U-T designator=Y? comment=8 MHz CL10pF
+  model PCBLIB XTAL_Abracon_ABM3B_5.0x3.2mm current=True links=1
+  pin 1 name=X1 x=-150 y=0 orient=2 len=150 elec=4
+  pin 3 name=X2 x=150 y=0 orient=0 len=150 elec=4
+  pin 2 name=CASE x=-100 y=-200 orient=3 len=100 elec=4
+  pin 4 name=CASE x=100 y=-200 orient=3 len=100 elec=4
+  pins=4
+SYMBOL USB4125-GF-A-0190 designator=J? comment=USB-C PWR
+  pin A9 name=VBUS x=1000 y=-100 orient=0 len=200 elec=4
+  pin B9 name=VBUS x=1000 y=-200 orient=0 len=200 elec=4
+  pin A5 name=CC1 x=1000 y=-300 orient=0 len=200 elec=4
+  pin B5 name=CC2 x=1000 y=-400 orient=0 len=200 elec=4
+  pin A12 name=GND x=1000 y=-500 orient=0 len=200 elec=4
+  pin B12 name=GND x=1000 y=-600 orient=0 len=200 elec=4
+  pin SH1 name=SH x=200 y=-800 orient=3 len=200 elec=4
+  pin SH2 name=SH x=400 y=-800 orient=3 len=200 elec=4
+  pin SH3 name=SH x=600 y=-800 orient=3 len=200 elec=4
+  pin SH4 name=SH x=800 y=-800 orient=3 len=200 elec=4
+  model PCBLIB GCT_USB4125-GF-A-0190 current=True links=1
+  pins=10
+SYMBOL AP2112K-3.3TRG1 designator=U? comment=AP2112K-3.3TRG1
+  pin 1 name=VIN x=0 y=-100 orient=2 len=200 elec=7
+  pin 3 name=EN x=0 y=-300 orient=2 len=200 elec=0
+  pin 5 name=VOUT x=800 y=-100 orient=0 len=200 elec=7
+  pin 4 name=NC x=800 y=-300 orient=0 len=200 elec=4
+  pin 2 name=GND x=400 y=-500 orient=3 len=200 elec=7
+  model PCBLIB SOT25_Diodes current=True links=1
+  pins=5
+SYMBOL STM32F405RGT6 designator=U? comment=STM32F405RGT6
+  pin 1 name=VBAT x=0 y=-100 orient=2 len=200 elec=7
+  pin 19 name=VDD x=0 y=-200 orient=2 len=200 elec=7
+  pin 32 name=VDD x=0 y=-300 orient=2 len=200 elec=7
+  pin 48 name=VDD x=0 y=-400 orient=2 len=200 elec=7
+  pin 64 name=VDD x=0 y=-500 orient=2 len=200 elec=7
+  pin 13 name=VDDA x=0 y=-600 orient=2 len=200 elec=7
+  pin 31 name=VCAP_1 x=0 y=-800 orient=2 len=200 elec=7
+  pin 47 name=VCAP_2 x=0 y=-900 orient=2 len=200 elec=7
+  pin 7 name=NRST x=0 y=-1100 orient=2 len=200 elec=1
+  pin 60 name=BOOT0 x=0 y=-1200 orient=2 len=200 elec=0
+  pin 28 name=PB2-BOOT1 x=0 y=-1300 orient=2 len=200 elec=1
+  pin 5 name=PH0-OSC_IN x=0 y=-1500 orient=2 len=200 elec=1
+  pin 6 name=PH1-OSC_OUT x=0 y=-1600 orient=2 len=200 elec=1
+  pin 8 name=PC0 x=0 y=-1800 orient=2 len=200 elec=1
+  pin 9 name=PC1 x=0 y=-1900 orient=2 len=200 elec=1
+  pin 10 name=PC2 x=0 y=-2000 orient=2 len=200 elec=1
+  pin 11 name=PC3 x=0 y=-2100 orient=2 len=200 elec=1
+  pin 24 name=PC4 x=0 y=-2200 orient=2 len=200 elec=1
+  pin 25 name=PC5 x=0 y=-2300 orient=2 len=200 elec=1
+  pin 37 name=PC6 x=0 y=-2400 orient=2 len=200 elec=1
+  pin 38 name=PC7 x=0 y=-2500 orient=2 len=200 elec=1
+  pin 39 name=PC8 x=0 y=-2600 orient=2 len=200 elec=1
+  pin 40 name=PC9 x=0 y=-2700 orient=2 len=200 elec=1
+  pin 51 name=PC10 x=0 y=-2800 orient=2 len=200 elec=1
+  pin 52 name=PC11 x=0 y=-2900 orient=2 len=200 elec=1
+  pin 53 name=PC12 x=0 y=-3000 orient=2 len=200 elec=1
+  pin 2 name=PC13 x=0 y=-3100 orient=2 len=200 elec=1
+  pin 3 name=PC14-OSC32_IN x=0 y=-3200 orient=2 len=200 elec=1
+  pin 4 name=PC15-OSC32_OUT x=0 y=-3300 orient=2 len=200 elec=1
+  pin 54 name=PD2 x=0 y=-3400 orient=2 len=200 elec=1
+  pin 18 name=VSS x=0 y=-3600 orient=2 len=200 elec=7
+  pin 63 name=VSS x=0 y=-3700 orient=2 len=200 elec=7
+  pin 12 name=VSSA x=0 y=-3800 orient=2 len=200 elec=7
+  pin 14 name=PA0-WKUP x=1800 y=-100 orient=0 len=200 elec=1
+  pin 15 name=PA1 x=1800 y=-200 orient=0 len=200 elec=1
+  pin 16 name=PA2 x=1800 y=-300 orient=0 len=200 elec=1
+  pin 17 name=PA3 x=1800 y=-400 orient=0 len=200 elec=1
+  pin 20 name=PA4 x=1800 y=-500 orient=0 len=200 elec=1
+  pin 21 name=PA5 x=1800 y=-600 orient=0 len=200 elec=1
+  pin 22 name=PA6 x=1800 y=-700 orient=0 len=200 elec=1
+  pin 23 name=PA7 x=1800 y=-800 orient=0 len=200 elec=1
+  pin 41 name=PA8 x=1800 y=-900 orient=0 len=200 elec=1
+  pin 42 name=PA9 x=1800 y=-1000 orient=0 len=200 elec=1
+  pin 43 name=PA10 x=1800 y=-1100 orient=0 len=200 elec=1
+  pin 44 name=PA11 x=1800 y=-1200 orient=0 len=200 elec=1
+  pin 45 name=PA12 x=1800 y=-1300 orient=0 len=200 elec=1
+  pin 46 name=PA13-SWDIO x=1800 y=-1400 orient=0 len=200 elec=1
+  pin 49 name=PA14-SWCLK x=1800 y=-1500 orient=0 len=200 elec=1
+  pin 50 name=PA15 x=1800 y=-1600 orient=0 len=200 elec=1
+  pin 26 name=PB0 x=1800 y=-1800 orient=0 len=200 elec=1
+  pin 27 name=PB1 x=1800 y=-1900 orient=0 len=200 elec=1
+  pin 55 name=PB3 x=1800 y=-2000 orient=0 len=200 elec=1
+  pin 56 name=PB4 x=1800 y=-2100 orient=0 len=200 elec=1
+  pin 57 name=PB5 x=1800 y=-2200 orient=0 len=200 elec=1
+  pin 58 name=PB6 x=1800 y=-2300 orient=0 len=200 elec=1
+  pin 59 name=PB7 x=1800 y=-2400 orient=0 len=200 elec=1
+  pin 61 name=PB8 x=1800 y=-2500 orient=0 len=200 elec=1
+  pin 62 name=PB9 x=1800 y=-2600 orient=0 len=200 elec=1
+  pin 29 name=PB10 x=1800 y=-2700 orient=0 len=200 elec=1
+  pin 30 name=PB11 x=1800 y=-2800 orient=0 len=200 elec=1
+  pin 33 name=PB12 x=1800 y=-2900 orient=0 len=200 elec=1
+  pin 34 name=PB13 x=1800 y=-3000 orient=0 len=200 elec=1
+  pin 35 name=PB14 x=1800 y=-3100 orient=0 len=200 elec=1
+  pin 36 name=PB15 x=1800 y=-3200 orient=0 len=200 elec=1
+  model PCBLIB LQFP64_10x10mm_P0.5mm current=True links=1
+  pins=64
+SYMBOL LTST-C190KGKT designator=D? comment=Green
+  pin 2 name=A x=0 y=60 orient=1 len=240 elec=4
+  pin 1 name=K x=0 y=-60 orient=3 len=240 elec=4
+  model PCBLIB LED_0603_LiteOn_LTST-C190 current=True links=1
+  pins=2
+SYMBOL HDR_SWD_1x05 designator=J? comment=HDR_SWD_1x05
+  pin 1 name=SWDIO x=0 y=-100 orient=2 len=200 elec=4
+  pin 2 name=SWCLK x=0 y=-200 orient=2 len=200 elec=4
+  pin 3 name=NRST x=0 y=-300 orient=2 len=200 elec=4
+  pin 4 name=VTREF_3V3 x=0 y=-400 orient=2 len=200 elec=4
+  pin 5 name=GND x=0 y=-500 orient=2 len=200 elec=4
+  model PCBLIB PinHeader_1x05_P2.54mm_Vertical current=True links=1
+  pins=5
+SYMBOL HDR_SPI_1x06 designator=J? comment=HDR_SPI_1x06
+  pin 1 name=CS_N x=0 y=-100 orient=2 len=200 elec=4
+  pin 2 name=SCK x=0 y=-200 orient=2 len=200 elec=4
+  pin 3 name=MISO x=0 y=-300 orient=2 len=200 elec=4
+  pin 4 name=MOSI x=0 y=-400 orient=2 len=200 elec=4
+  pin 5 name=3V3 x=0 y=-500 orient=2 len=200 elec=4
+  pin 6 name=GND x=0 y=-600 orient=2 len=200 elec=4
+  model PCBLIB PinHeader_1x06_P2.54mm_Vertical current=True links=1
+  pins=6
+SYMBOL HDR_I2C_1x04 designator=J? comment=HDR_I2C_1x04
+  pin 1 name=SCL x=0 y=-100 orient=2 len=200 elec=4
+  pin 2 name=SDA x=0 y=-200 orient=2 len=200 elec=4
+  pin 3 name=3V3 x=0 y=-300 orient=2 len=200 elec=4
+  pin 4 name=GND x=0 y=-400 orient=2 len=200 elec=4
+  model PCBLIB PinHeader_1x04_P2.54mm_Vertical current=True links=1
+  pins=4
+SYMBOL TestPoint designator=TP? comment=TP
+  pin 1 name=1 x=0 y=-150 orient=1 len=150 elec=4
+  model PCBLIB TestPoint_Pad_D1.5mm current=True links=1
+  pins=1
+SYMBOL B3U-1000P designator=SW? comment=B3U-1000P
+  pin 1 name=1 x=0 y=100 orient=1 len=200 elec=4
+  pin 2 name=2 x=0 y=-100 orient=3 len=200 elec=4
+  model PCBLIB SW_Omron_B3U-1000P current=True links=1
+  pins=2
+SYMBOL R_0603 designator=R? comment=R
+  pin 1 name=1 x=0 y=100 orient=1 len=200 elec=4
+  pin 2 name=2 x=0 y=-100 orient=3 len=200 elec=4
+  model PCBLIB R_0603_1608Metric current=True links=1
+  pins=2
+SYMBOL C_1206 designator=C? comment=C
+  pin 1 name=1 x=0 y=30 orient=1 len=270 elec=4
+  pin 2 name=2 x=0 y=-30 orient=3 len=270 elec=4
+  model PCBLIB C_1206_3216Metric current=True links=1
+  pins=2
+SYMBOL C_0805 designator=C? comment=C
+  pin 1 name=1 x=0 y=30 orient=1 len=270 elec=4
+  pin 2 name=2 x=0 y=-30 orient=3 len=270 elec=4
+  model PCBLIB C_0805_2012Metric current=True links=1
+  pins=2
+SYMBOL C_0603 designator=C? comment=C
+  pin 1 name=1 x=0 y=30 orient=1 len=270 elec=4
+  pin 2 name=2 x=0 y=-30 orient=3 len=270 elec=4
+  model PCBLIB C_0603_1608Metric current=True links=1
+  pins=2

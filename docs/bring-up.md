@@ -2,7 +2,7 @@
 
 [Back to the board overview](../README.md)
 
-This procedure uses the labels in the [concept view](../assets/layout.webp). Confirm the pinout, supply limits and reference points against the actual schematic before connecting equipment.
+This procedure uses the labels on the Rev A silkscreen and in the [schematic](../STM32F405_RevA/Project%20Outputs%20for%20STM32F405_RevA/Schematic%20Prints.PDF). The [Rev A bring-up plan](../STM32F405_RevA/BRINGUP.md) has the expected values and the tables to record each reading. Confirm supply limits and reference points against the schematic before connecting equipment.
 
 ## Follow the power path
 
@@ -14,9 +14,9 @@ This procedure uses the labels in the [concept view](../assets/layout.webp). Con
 
 ## Isolate interface faults
 
-| Interface in concept | Signals | First diagnostic |
+| Header | Signals | First diagnostic |
 | --- | --- | --- |
-| J2 · SWD | PA13 / SWDIO, PA14 / SWCLK, NRST | Check reset release and clock activity during attach. |
+| J2 · SWD | PA13 / SWDIO, PA14 / SWCLK, NRST | Check reset release and clock activity during attach. J2 has a custom pinout (1 SWDIO, 2 SWCLK, 3 NRST, 4 3V3, 5 GND), so check the probe cable first. |
 | J3 · SPI | PA4 / CS, PA5 / SCK, PA6 / MISO, PA7 / MOSI | Trigger on chip select and compare clock polarity and sampling edge with the peripheral specification. |
 | J4 · I²C | PB6 / SCL, PB7 / SDA | Check idle levels and the address acknowledgement. Include peripheral pull-ups when evaluating rise time. |
 

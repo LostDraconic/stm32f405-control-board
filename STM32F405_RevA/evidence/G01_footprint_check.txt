@@ -1,0 +1,15 @@
+OK  LQFP64_10x10mm_P0.5mm 64 pads
+OK  SOT25_Diodes 5 pads
+OK  GCT_USB4125-GF-A-0190 10 pads
+OK  PinHeader_1x04_P2.54mm_Vertical 4 pads
+OK  PinHeader_1x05_P2.54mm_Vertical 5 pads
+OK  PinHeader_1x06_P2.54mm_Vertical 6 pads
+OK  XTAL_Abracon_ABM3B_5.0x3.2mm 4 pads
+OK  SW_Omron_B3U-1000P 2 pads
+OK  LED_0603_LiteOn_LTST-C190 2 pads
+OK  R_0603_1608Metric 2 pads
+OK  C_0603_1608Metric 2 pads
+OK  C_0805_2012Metric 2 pads
+OK  C_1206_3216Metric 2 pads
+OK  TestPoint_Pad_D1.5mm 1 pads
+RESULT PASS

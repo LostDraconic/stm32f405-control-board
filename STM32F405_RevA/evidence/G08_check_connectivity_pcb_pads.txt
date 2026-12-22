@@ -1,0 +1,5 @@
+Input: C:\Users\Owner\Downloads\STM32F405_Claude_Kit\STM32F405_RevA\evidence\G08_pcb_pad_nets_after_ECO.csv
+Expected 118 connected endpoints across 24 named nets; 40 intentional opens.
+MATCH: exported connections agree with the proposed Rev A labels and endpoints.
+Manually verify every NC, hidden pin, physical pad, part value, footprint and copper path.
+This comparison is not ERC, DRC, fabrication approval or a hardware test.

@@ -1,0 +1,27 @@
+Line,Qty,Designators,Value,Footprint,Manufacturer,MPN,Status,Description,Notes
+1,1,C1,4.7 uF 16 V X7R 1206,C_1206_3216Metric,,SELECT,SELECT,"Ceramic capacitor, 1206 (3216 metric).",Adjacent to U2 VIN; check input transients
+2,1,C2,2.2 uF 10 V X7R 0805,C_0805_2012Metric,,SELECT,SELECT,"Ceramic capacitor, 0805 (2012 metric).",Adjacent to U2 VOUT
+3,1,C3,10 uF 10 V X7R 1206,C_1206_3216Metric,,SELECT,SELECT,"Ceramic capacitor, 1206 (3216 metric).",U1 bulk; verify >= 4.7 uF effective
+4,7,C4 C7 C8 C9 C10 C11 C14,100 nF 16 V X7R 0603,C_0603_1608Metric,,SELECT,SELECT,"Ceramic capacitor, 0603 (1608 metric).",Near U1.7 NRST | U1.1 VBAT dedicated | U1.13 VDDA | U1.19 dedicated bypass | U1.32 dedicated bypass | U1.48 dedicated bypass | U1.64 dedicated bypass
+5,2,C5 C6,10 pF C0G +/-0.5 pF 0603,C_0603_1608Metric,,SELECT,TUNE,"Ceramic capacitor, 0603 (1608 metric).",Provisional load at Y1.1 | Provisional load at Y1.3
+6,2,C12 C13,"2.2 uF 10 V X7R 0805, ESR < 2 ohm",C_0805_2012Metric,,SELECT,SELECT,"Ceramic capacitor, 0805 (2012 metric).",VCAP_1 (U1.31) only; verify C at DC bias | VCAP_2 (U1.47) only; verify C at DC bias
+7,1,C15,1 uF 10 V X7R 0805,C_0805_2012Metric,,SELECT,SELECT,"Ceramic capacitor, 0805 (2012 metric).",U1.13 VDDA
+8,1,D1,PWR,LED_0603_LiteOn_LTST-C190,Lite-On,LTST-C190KGKT,CANDIDATE,"Lite-On LTST-C190KGKT green LED 0603. Pin 1 = cathode (K), pin 2 = anode (A).","Green PWR LED. 1=K, 2=A. Check cathode marking"
+9,1,D2,STAT,LED_0603_LiteOn_LTST-C190,Lite-On,LTST-C190KGKT,CANDIDATE,"Lite-On LTST-C190KGKT green LED 0603. Pin 1 = cathode (K), pin 2 = anode (A).","Green STAT LED. 1=K, 2=A. Check cathode marking"
+10,1,J1,USB4125-GF-A-0190,GCT_USB4125-GF-A-0190,GCT,USB4125-GF-A-0190,CANDIDATE,"GCT USB4125 USB Type-C receptacle, power only (VBUS, CC1, CC2, GND), 4 shell stakes SH1-SH4 (local IDs).","Check 1.90 mm stakes, slots, board thickness, overhang, cable access"
+11,1,J2,SWD,PinHeader_1x05_P2.54mm_Vertical,Wurth Elektronik,61300511121,CANDIDATE,"SWD header 1x5 2.54 mm (custom pinout): 1 SWDIO, 2 SWCLK, 3 NRST, 4 VTREF 3V3 (reference sense only), 5 GND.","Wurth WR-PHD 61300511121, pin 1 at top. VTREF = 3V3 reference sense only"
+12,1,J3,SPI1,PinHeader_1x06_P2.54mm_Vertical,Wurth Elektronik,61300611121,CANDIDATE,"SPI1 header 1x6 2.54 mm: 1 CS_N, 2 SCK, 3 MISO, 4 MOSI, 5 3V3 out, 6 GND.","Wurth WR-PHD 61300611121, pin 1 at top. 3V3 out only"
+13,1,J4,I2C1,PinHeader_1x04_P2.54mm_Vertical,Wurth Elektronik,61300411121,CANDIDATE,"I2C1 header 1x4 2.54 mm: 1 SCL, 2 SDA, 3 3V3 out, 4 GND.","Wurth WR-PHD 61300411121, pin 1 at top. 3V3 out only"
+14,2,R1 R2,5.1 kOhm 1% >=0.1 W,R_0603_1608Metric,,SELECT,SELECT,"Chip resistor, 0603 (1608 metric).",Independent CC1 Rd | Independent CC2 Rd
+15,2,R3 R4,1 kOhm 1% >=0.1 W,R_0603_1608Metric,,SELECT,SELECT,"Chip resistor, 0603 (1608 metric).",PWR LED series | STAT LED series
+16,3,R5 R8 R9,10 kOhm 1% >=0.1 W,R_0603_1608Metric,,SELECT,SELECT,"Chip resistor, 0603 (1608 metric).",BOOT0 pull-down: boot main flash | Holds CS_N inactive (high) during reset | PB2/BOOT1 strap pull-down
+17,2,R6 R7,4.7 kOhm 1% >=0.1 W,R_0603_1608Metric,,SELECT,SELECT,"Chip resistor, 0603 (1608 metric).",SCL pull-up; check total bus pull-ups | SDA pull-up; check total bus pull-ups
+18,1,R10,0 Ohm 0603,R_0603_1608Metric,,SELECT,TUNE,"Chip resistor, 0603 (1608 metric).",HSE_OUT series tuning link
+19,1,SW1,RST,SW_Omron_B3U-1000P,Omron,B3U-1000P,CANDIDATE,"Omron B3U-1000P tactile switch, normally open, top actuated, 2 terminals.","N.O. momentary, top actuated, no ground terminal"
+20,1,TP1,5V,TestPoint_Pad_D1.5mm,,,PCB ONLY,"Test point: top exposed copper pad, D1.5 mm, no paste.",Probe pad
+21,1,TP2,3V3,TestPoint_Pad_D1.5mm,,,PCB ONLY,"Test point: top exposed copper pad, D1.5 mm, no paste.",Probe pad
+22,1,TP3,GND,TestPoint_Pad_D1.5mm,,,PCB ONLY,"Test point: top exposed copper pad, D1.5 mm, no paste.",Probe pad
+23,1,TP4,NRST,TestPoint_Pad_D1.5mm,,,PCB ONLY,"Test point: top exposed copper pad, D1.5 mm, no paste.",Probe pad
+24,1,U1,STM32F405RGT6,LQFP64_10x10mm_P0.5mm,STMicroelectronics,STM32F405RGT6,TARGET,"ST STM32F405RGT6, Arm Cortex-M4F MCU, 1 MB flash, LQFP64 10x10 mm. Pin numbers per DS8626 Rev 12 Figure 12.","DS8626 Rev 12 Fig. 12 top view, pin 1 checked"
+25,1,U2,AP2112K-3.3TRG1,SOT25_Diodes,Diodes Incorporated,AP2112K-3.3TRG1,TARGET,"Diodes AP2112K-3.3, 600 mA CMOS LDO, 3.3 V fixed, SOT25. 1 VIN, 2 GND, 3 EN, 4 NC, 5 VOUT.","1 VIN, 2 GND, 3 EN, 4 NC, 5 VOUT"
+26,1,Y1,8MHz,XTAL_Abracon_ABM3B_5.0x3.2mm,Abracon,ABM3B-8.000MHZ-10-1-U-T,CANDIDATE,"Abracon ABM3B 8.000 MHz crystal, CL 10 pF, +/-10 ppm, 5.0x3.2 mm. Pins 1 and 3 crystal, 2 and 4 case.","CL 10 pF; validate ESR, drive, C0"

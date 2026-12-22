@@ -1,0 +1,10 @@
+Output: Footprint Comparison Report
+Type  : FootprintComparison
+From  : PCB Document [STM32F405_RevA.PcbDoc]
+   Generated File[STM32F405_RevA.html]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 11:19:42 PM On 12/21/2026
