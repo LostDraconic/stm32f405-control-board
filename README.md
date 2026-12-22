@@ -2,89 +2,83 @@
 
 **Niketh Nallamolu** · Electrical Engineering, Rensselaer Polytechnic Institute · 2026
 
-A four-layer STM32F405 board for testing SPI and I²C peripherals while the SWD debugger stays connected. A USB-C input supplies 5 V to an AP2112K regulator, which powers the microcontroller at 3.3 V.
+I designed this STM32F405 board to test SPI and I²C sensors with the SWD debugger connected. If a sensor stops responding, I want to pause the firmware and probe the power rails without disturbing the wiring.
 
-Rev A is a native Altium Designer project, and all of it is in [`STM32F405_RevA/`](STM32F405_RevA). I wrote the brief: the parts kit, the pin map, the outline and connector positions, the design rules and twenty acceptance gates. Claude Code, an AI agent, built the project against that brief through Altium's scripting interface: libraries, schematic, placement, routing and outputs. The evidence for each gate is in the project folder. The board has not been fabricated or measured.
+**Rev A** · PCB layout complete · 0 DRC violations and 0 warnings · Fabrication and bench testing pending
 
-![Rev A in Altium Designer, all layers: USB-C and the regulator on the left, the STM32F405 in the centre, SWD, SPI and I²C headers down the right edge and test points TP1 to TP4 along the bottom](assets/rev-a-pcb.webp)
+[Schematic PDF](STM32F405_RevA/Project%20Outputs%20for%20STM32F405_RevA/Schematic%20Prints.PDF) · [Altium project](STM32F405_RevA/) · [Design review](STM32F405_RevA/DESIGN_REVIEW.md) · [Test plan](STM32F405_RevA/BRINGUP.md) · [Interactive case study](https://nikethnallamolu.com/projects/stm32-control-board/)
 
-*Rev A in the Altium PCB editor, all layers. Top copper is red and bottom copper blue. The mirrored text is bottom silkscreen, seen through the board.*
+![Altium layout of the 78 × 52 mm PCB. USB-C and the regulator sit on the left, the STM32F405 is in the center, the three headers are on the right and the test points run along the bottom.](assets/rev-a-pcb.webp)
 
-[Rev A project](STM32F405_RevA) · [Status and gates](STM32F405_RevA/STATUS.md) · [Design review](STM32F405_RevA/DESIGN_REVIEW.md) · [Bring-up plan](STM32F405_RevA/BRINGUP.md) · [Python voltage checker](check_rails.py) · [Case study](https://nikethnallamolu.com/projects/stm32-control-board/)
+*Rev A in Altium Designer. Red traces are on the top layer and blue traces are on the bottom.*
 
-## Rev A at a glance
+## What I designed
 
-| | |
+I mapped the pins, set the routing rules and laid out the power, clock and interface circuits in Altium Designer. I used Python and DelphiScript to automate parts of schematic capture, placement and routing, with occasional help from Claude Code. I also wrote a [Python voltage checker](check_rails.py) for bring-up.
+
+| Board | Rev A |
 | --- | --- |
-| Board | 78 × 52 mm, four layers: top signals, L2 ground plane, L3 3.3 V plane, bottom signals. Four 3.2 mm mounting holes. |
-| Parts | 39 placed: STM32F405RGT6, AP2112K-3.3 regulator, 8 MHz crystal, USB-C receptacle for 5 V power, SWD, SPI1 and I²C1 headers, power and status LEDs, a reset button and four test points. |
-| Checks | Altium DRC: 0 violations and 0 warnings after save, close and reopen. 24 nets and 118 connected pins match the expected netlist. 164 of 164 tracks and 49 of 49 vias read back as designed. |
-| Power | 107 mA worst case on the board and a 43 °C regulator junction rise at 5.5 V in. That sets a 100 mA budget for the 3V3 pins on J3 and J4 together. Calculated, not measured. |
-| Gates | 12 of 20 pass. Three are blocked on exact order codes for the passives, one LED drawing and vendor 3D models. The last five need a real board. See [`Gate_Log.csv`](STM32F405_RevA/Gate_Log.csv). |
+| Microcontroller | STM32F405RGT6, LQFP-64, 8 MHz external crystal |
+| Power | 5 V from USB-C, regulated to 3.3 V by an AP2112K |
+| Layout | 78 × 52 mm, 39 components, dedicated ground and 3.3 V planes |
+| Interfaces | SWD with reset, SPI1 on PA4–PA7, I²C1 on PB6 and PB7 |
 
-![Altium 3D view of the top of the board, with pads and silkscreen but no component bodies](assets/rev-a-3d.webp)
+## Three design decisions
 
-*3D view from the assembly output job. Pads and silkscreen only, until the footprints get vendor 3D models.*
+**Keeping the reset trace clear of the crystal.** During layout review, I found that the bottom-layer reset trace ran under the edge of the 8 MHz crystal. I shifted that segment 1.8 mm, then checked the route again in the saved PCB file. You can follow [NRST in the layout data](STM32F405_RevA/evidence/G13_copper_readback_after_reopen.csv).
 
-## What's in the project folder
+**Probing both sides of the regulator.** I put TP1 on the 5 V input and TP2 on the 3.3 V output, with a shared ground at TP3. If the output dips, I can check whether the input dipped at the same time. TP4 lets me probe reset while the debugger stays attached.
 
-| Path | Contents |
+**Setting a current budget for sensors.** I estimated a worst-case board load of 107 mA. At 5.5 V input and 40 °C ambient, the [regulator thermal model](STM32F405_RevA/evidence/G04_power_budget.txt) left 103 mA for peripherals. I rounded that down to **100 mA shared across J3 and J4**. I’ll check the estimate on the first prototype.
+
+![USB-C feeds the AP2112K regulator. The 3.3 V rail powers the STM32F405, with separate SWD, SPI and I²C headers and four test points.](assets/architecture.svg)
+
+## What I verified in Altium
+
+| Check | Result |
 | --- | --- |
-| [`STM32F405_RevA.PrjPcb`](STM32F405_RevA/STM32F405_RevA.PrjPcb) | The Altium project. Open this one. |
-| `STM32F405_RevA.SchDoc`, `STM32F405_RevA.PcbDoc` | The schematic (one A3 sheet) and the four-layer board. |
-| `STM32F405_RevA.SchLib`, `STM32F405_RevA.PcbLib` | Project-local symbol and footprint libraries, built from the manufacturers' drawings. |
-| `STM32F405_RevA_Fabrication.OutJob`, `STM32F405_RevA_Assembly.OutJob` | The output jobs. |
-| [`Project Outputs for STM32F405_RevA/`](STM32F405_RevA/Project%20Outputs%20for%20STM32F405_RevA) | What the output jobs wrote: Gerbers with both planes, NC drill, IPC-2581, BOM, pick-and-place, STEP, an ASCII board export, the DRC and footprint-comparison reports, and the schematic, fabrication and assembly PDFs. |
-| [`evidence/`](STM32F405_RevA/evidence) | The files behind each gate, named by gate number (G01 to G15). |
-| [`automation/`](STM32F405_RevA/automation) | The DelphiScript and Python that built and checked the project, with their logs. `layout.py` is the placement and routing model, with a clearance and connectivity checker and its self-test. `power_budget.py` is the Gate 04 calculation. |
-| [`STATUS.md`](STM32F405_RevA/STATUS.md), [`Gate_Log.csv`](STM32F405_RevA/Gate_Log.csv) | Where each gate stands and its evidence. |
-| [`DESIGN_REVIEW.md`](STM32F405_RevA/DESIGN_REVIEW.md) | Layout review notes, including the NRST track that ran under the crystal in the first layout and was moved. |
-| [`BRINGUP.md`](STM32F405_RevA/BRINGUP.md) | The bench plan for gates 16 to 20, with tables to fill in. Nothing in it has been measured. |
-| [`bench/Rail_Readings.csv`](STM32F405_RevA/bench/Rail_Readings.csv) | An empty readings sheet in the format `check_rails.py` reads. |
+| [Schematic electrical rules](STM32F405_RevA/evidence/G06_compile_violations.csv) | 0 errors and 1 reviewed warning. BOOT0 has no active driver because R5 pulls it low. |
+| [Pin connections](STM32F405_RevA/evidence/G13_check_connectivity_after_reopen.txt) | All 118 connected pins matched the pin map across 24 nets. I left 40 pins unconnected by design. |
+| [PCB design rules](STM32F405_RevA/evidence/G13_DRC_after_save_close_reopen.txt) | 0 violations and 0 warnings after reopening the project, including the check for unrouted nets. |
+| [Routing comparison](STM32F405_RevA/evidence/G13_copper_vs_model.txt) | All 164 track segments and 49 vias in the saved board matched the Python model. |
 
-### Open it
+The [verification log](STM32F405_RevA/STATUS.md) covers 20 checks. Twelve passed. Three are pending part numbers, an LED drawing or component models. The final five require an assembled board.
 
-- **In Altium Designer:** open `STM32F405_RevA/STM32F405_RevA.PrjPcb`. It was built in Altium Designer 26.12. The libraries are project-local, so nothing else is needed.
-- **Without Altium:** the PDFs in `Project Outputs for STM32F405_RevA/` show the schematic and the fabrication and assembly drawings. The Gerbers open in any Gerber viewer and the STEP file in any MCAD tool.
+## Before the first prototype
 
-### Not released for fabrication
+The [manufacturing files](STM32F405_RevA/Project%20Outputs%20for%20STM32F405_RevA/) are **drafts**. I still need to finalize 12 [bill of materials](STM32F405_RevA/evidence/G14_STM32F405_RevA_BOM.csv) entries, confirm component clearances, review USB-C input protection and check the Gerbers against the fabricator’s rules.
 
-The outputs are drafts. Before ordering: pick exact order codes for the 12 BOM lines still marked SELECT, decide on ESD and fuse protection for the USB input, and check the Gerbers against the chosen fab's rules.
+Once I have a board, I’ll check both rails under the same load and look for startup dips with an oscilloscope. Then I’ll verify reset, SWD and the clock before running an SPI loopback and reading a known I²C device ID. The [bench guide](docs/bring-up.md) has the header pinouts and test points.
 
-### About these files
+<details>
+<summary>View the PCB in Altium’s 3D viewer</summary>
 
-- The scripts hard-code the project folder in constants such as `BASE` and `LOGF` near the top. Point them at your own copy before running anything.
-- Before publishing, the Windows user name in local paths was replaced with `Owner`, in the scripts, logs, reports and native Altium files. Nothing else in the project folder was changed.
-- Left out: Altium's local history, the ECO log, scratch libraries from library testing, and the manufacturers' datasheets. The datasheets used were ST DS8626 (STM32F405), Diodes DS39724 (AP2112), Abracon ABM3B, the GCT USB4125 drawing, Würth 61300411121 and 61300511121, Omron B3U and Lite-On LTST-C190.
+![Rev A board outline, pads and silkscreen in Altium’s 3D viewer. Component bodies are absent.](assets/rev-a-3d.webp)
 
-## Design choices
+This view shows the pads and silkscreen. The mechanical clearance check still needs the component models.
 
-![USB-C input, 3.3 V regulator, STM32F405, debug and peripheral headers, and test points](assets/architecture.svg)
+</details>
 
-| Task | Design choice | Why it matters |
-| --- | --- | --- |
-| Trace a power fault | TP1 (5 V) and TP2 (3.3 V) share a ground reference at TP3 | Comparing both readings helps isolate a low input voltage from a regulator or load problem. |
-| Check the MCU supply | Decoupling capacitors close to the MCU supply pins, each with its own via into the ground plane | Short connections between the supply pins, capacitors and ground help reduce loop inductance. |
-| Debug with peripherals attached | Separate SWD, SPI and I²C headers and a reset test point (TP4) | The debugger can stay connected while a peripheral is under test. |
+## Try the voltage checker
 
-## First-prototype validation plan
-
-I wrote a Python script to compare each measured rail voltage with its nominal value and flag readings outside the specified tolerance. For the first prototype, I plan to measure both rails under the same load, then use an oscilloscope to check for brief supply dips during startup. The [bench procedure](docs/bring-up.md) covers power, reset, SWD and peripheral checks, and the [Rev A bring-up plan](STM32F405_RevA/BRINGUP.md) adds expected values and tables for each step.
-
-### Try the voltage check
-
-This standalone recreation of the comparison tool uses the Python standard library. Run from the repository root with Python 3.9 or newer.
+Run these commands from the repository root with Python 3.9 or newer. The checker uses the standard library.
 
 ```sh
 python -m unittest -v
 python check_rails.py examples/synthetic.csv
 ```
 
-The **synthetic example** deliberately puts the second rail outside its example tolerance.
+The [synthetic example](examples/synthetic.csv) includes one deliberately low reading to demonstrate how the script flags a fault.
 
 ```text
 PASS  TP1_5V      5.02 V  (+0.02 V)
 FAIL  TP2_3V3     3.17 V  (-0.13 V)
 ```
 
-The second reading is 130 mV below nominal, beyond the example limit of 100 mV. The command returns `1` for this case, `0` when every reading passes and `2` for invalid input. Replace the [CSV](examples/synthetic.csv) with your own readings and absolute tolerances in volts. The example values are illustrative and do not establish board performance.
+The second reading is 130 mV below nominal, outside the example tolerance of 100 mV. The script returns `0` when all readings pass, `1` for an out-of-range reading and `2` for an input error. For bench data, fill in a copy of the [readings template](STM32F405_RevA/bench/Rail_Readings.csv).
+
+## Open the design
+
+- **Altium Designer** — Open [STM32F405_RevA.PrjPcb](STM32F405_RevA/STM32F405_RevA.PrjPcb) with the project folder intact. I used Altium Designer 26.12 with project-local libraries.
+- **PDFs** — Review the [schematic](STM32F405_RevA/Project%20Outputs%20for%20STM32F405_RevA/Schematic%20Prints.PDF), [fabrication drawing](STM32F405_RevA/Project%20Outputs%20for%20STM32F405_RevA/Fabrication.pdf) and [assembly drawing](STM32F405_RevA/Project%20Outputs%20for%20STM32F405_RevA/AssemblyDrawing.pdf).
+- **Automation** — [Layout model](STM32F405_RevA/automation/layout.py) · [Power calculation](STM32F405_RevA/automation/power_budget.py) · [Altium scripts](STM32F405_RevA/automation/) · [Verification reports](STM32F405_RevA/evidence/). Some automation scripts use local Windows paths. Update those paths for your workspace before running them.
